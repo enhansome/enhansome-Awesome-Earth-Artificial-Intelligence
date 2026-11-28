@@ -19,7 +19,7 @@
             "open_issues": 144,
             "owner": "ageron",
             "repo": "handson-ml",
-            "stars": 25600,
+            "stars": 25601,
             "topics": [
               "deep-learning",
               "deprecated",
@@ -51,7 +51,7 @@
             "open_issues": 21,
             "owner": "afshinea",
             "repo": "stanford-cs-229-machine-learning",
-            "stars": 20409,
+            "stars": 20408,
             "topics": [
               "cheatsheet",
               "cs229",
@@ -102,7 +102,7 @@
             "open_issues": 0,
             "owner": "radiantearth",
             "repo": "ml4eo-bootcamp-2021",
-            "stars": 104,
+            "stars": 105,
             "topics": [
               "machine-learning",
               "remote-sensing",
@@ -175,11 +175,11 @@
             "id": 369428935,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:26:00Z",
+            "last_commit": "2026-11-28T10:30:20Z",
             "open_issues": 216,
             "owner": "torchgeo",
             "repo": "torchgeo",
-            "stars": 4251,
+            "stars": 4252,
             "topics": [
               "computer-vision",
               "datasets",
@@ -208,11 +208,11 @@
             "id": 629789089,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:47:04Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T02:22:05Z",
+            "open_issues": 1,
             "owner": "opengeos",
             "repo": "segment-geospatial",
-            "stars": 4219,
+            "stars": 4218,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -237,11 +237,11 @@
             "id": 677526746,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:18:36Z",
+            "last_commit": "2026-11-28T16:47:47Z",
             "open_issues": 0,
             "owner": "opengeos",
             "repo": "geoai",
-            "stars": 3497,
+            "stars": 3498,
             "topics": [
               "ai",
               "data-science",
@@ -298,7 +298,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T10:23:47Z",
-            "open_issues": 66,
+            "open_issues": 67,
             "owner": "torchgeo",
             "repo": "terratorch",
             "stars": 887,
@@ -329,7 +329,7 @@
             "language": "Jupyter Notebook",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T06:32:03Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "NVIDIA",
             "repo": "torch-harmonics",
             "stars": 733,
@@ -379,7 +379,7 @@
             "open_issues": 7,
             "owner": "ecmwf-lab",
             "repo": "ai-models",
-            "stars": 606,
+            "stars": 607,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -672,6 +672,27 @@
         },
         {
           "node_type": "item",
+          "title": "GRIME AI",
+          "description": "website - Ecohydrological workflow suite for ground-based time-lapse imagery, from acquisition through ML applications",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": "https://grime-lab.github.io/GRIME-AI/",
+            "id": 917968665,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-28T01:53:02Z",
+            "open_issues": 0,
+            "owner": "GRIME-Lab",
+            "repo": "GRIME-AI",
+            "stars": 7,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:50:30.123Z"
+        },
+        {
+          "node_type": "item",
           "title": "AI Edit by TerraLab",
           "description": "QGIS plugin: edit aerial and satellite imagery from a text prompt (land cover, building extraction, object removal, flood simulation), georeferenced output",
           "children": [],
@@ -705,27 +726,6 @@
             ]
           },
           "first_seen": "2026-10-13T16:56:16.686Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GRIME AI",
-          "description": "website - Ecohydrological workflow suite for ground-based time-lapse imagery, from acquisition through ML applications",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": "https://grime-lab.github.io/GRIME-AI/",
-            "id": 917968665,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-25T01:30:19Z",
-            "open_issues": 0,
-            "owner": "GRIME-Lab",
-            "repo": "GRIME-AI",
-            "stars": 6,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:50:30.123Z"
         }
       ],
       "title": "Tools"
@@ -800,7 +800,7 @@
                 "open_issues": 19,
                 "owner": "IBM",
                 "repo": "terramind",
-                "stars": 336,
+                "stars": 338,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:50:30.123Z"
@@ -849,7 +849,7 @@
                 "open_issues": 4,
                 "owner": "zhu-xlab",
                 "repo": "Copernicus-FM",
-                "stars": 153,
+                "stars": 154,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:50:30.123Z"
@@ -877,7 +877,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7762,
+                "stars": 7764,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -983,7 +983,7 @@
             "open_issues": 12,
             "owner": "kailashahirwar",
             "repo": "cheatsheets-ai",
-            "stars": 15445,
+            "stars": 15442,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -1341,7 +1341,7 @@
             "open_issues": 4,
             "owner": "zhu-xlab",
             "repo": "Copernicus-FM",
-            "stars": 153,
+            "stars": 154,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -1413,7 +1413,7 @@
             "open_issues": 43,
             "owner": "smousavi05",
             "repo": "EQTransformer",
-            "stars": 420,
+            "stars": 421,
             "topics": [
               "attention-mechanism",
               "deep-learning",
@@ -1754,7 +1754,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74926,
+            "stars": 74930,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -1775,7 +1775,7 @@
             "open_issues": 86,
             "owner": "meirwah",
             "repo": "awesome-workflow-engines",
-            "stars": 7972,
+            "stars": 7971,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -1796,7 +1796,7 @@
             "open_issues": 33,
             "owner": "pditommaso",
             "repo": "awesome-pipeline",
-            "stars": 6636,
+            "stars": 6635,
             "topics": [
               "awesome-list",
               "workflow"
@@ -2086,11 +2086,11 @@
                 "id": 1198539,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T05:02:44Z",
-                "open_issues": 20,
+                "last_commit": "2026-11-28T06:26:11Z",
+                "open_issues": 18,
                 "owner": "lutzroeder",
                 "repo": "netron",
-                "stars": 33732,
+                "stars": 33738,
                 "topics": [
                   "ai",
                   "coreml",
@@ -2124,11 +2124,11 @@
                 "id": 136202695,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T17:32:10Z",
-                "open_issues": 2285,
+                "last_commit": "2026-11-28T16:37:25Z",
+                "open_issues": 2304,
                 "owner": "mlflow",
                 "repo": "mlflow",
-                "stars": 28996,
+                "stars": 29001,
                 "topics": [
                   "agentops",
                   "agents",
@@ -2224,7 +2224,7 @@
                 "open_issues": 282,
                 "owner": "bentoml",
                 "repo": "BentoML",
-                "stars": 8949,
+                "stars": 8950,
                 "topics": [
                   "ai-inference",
                   "deep-learning",
@@ -2502,7 +2502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:57:11.978Z",
+    "last_updated": "2026-11-28T17:30:53.017Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Earth Science's Artificial Intelligence (AI) tutorials, notebooks, software, datasets, courses, books, video lectures and papers.  Contributions most welcome.",
