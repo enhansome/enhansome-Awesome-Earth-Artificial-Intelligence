@@ -51,7 +51,7 @@
             "open_issues": 21,
             "owner": "afshinea",
             "repo": "stanford-cs-229-machine-learning",
-            "stars": 20408,
+            "stars": 20407,
             "topics": [
               "cheatsheet",
               "cs229",
@@ -175,11 +175,11 @@
             "id": 369428935,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:30:20Z",
+            "last_commit": "2026-11-29T17:43:18Z",
             "open_issues": 216,
             "owner": "torchgeo",
             "repo": "torchgeo",
-            "stars": 4252,
+            "stars": 4256,
             "topics": [
               "computer-vision",
               "datasets",
@@ -212,7 +212,7 @@
             "open_issues": 1,
             "owner": "opengeos",
             "repo": "segment-geospatial",
-            "stars": 4218,
+            "stars": 4222,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -237,11 +237,11 @@
             "id": 677526746,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:47:47Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-28T23:36:10Z",
+            "open_issues": 1,
             "owner": "opengeos",
             "repo": "geoai",
-            "stars": 3498,
+            "stars": 3502,
             "topics": [
               "ai",
               "data-science",
@@ -301,7 +301,7 @@
             "open_issues": 67,
             "owner": "torchgeo",
             "repo": "terratorch",
-            "stars": 887,
+            "stars": 889,
             "topics": [
               "ai4good",
               "ai4science",
@@ -800,7 +800,7 @@
                 "open_issues": 19,
                 "owner": "IBM",
                 "repo": "terramind",
-                "stars": 338,
+                "stars": 339,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:50:30.123Z"
@@ -877,7 +877,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7764,
+                "stars": 7765,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -983,7 +983,7 @@
             "open_issues": 12,
             "owner": "kailashahirwar",
             "repo": "cheatsheets-ai",
-            "stars": 15442,
+            "stars": 15441,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -1754,7 +1754,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74930,
+            "stars": 74938,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -1775,7 +1775,7 @@
             "open_issues": 86,
             "owner": "meirwah",
             "repo": "awesome-workflow-engines",
-            "stars": 7971,
+            "stars": 7972,
             "topics": []
           },
           "first_seen": "2026-08-28T20:50:30.123Z"
@@ -1796,7 +1796,7 @@
             "open_issues": 33,
             "owner": "pditommaso",
             "repo": "awesome-pipeline",
-            "stars": 6635,
+            "stars": 6636,
             "topics": [
               "awesome-list",
               "workflow"
@@ -1850,7 +1850,7 @@
             "open_issues": 16,
             "owner": "softwareunderground",
             "repo": "awesome-open-geoscience",
-            "stars": 1890,
+            "stars": 1891,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2053,7 +2053,7 @@
                 "open_issues": 7,
                 "owner": "mindsdb",
                 "repo": "mindshub",
-                "stars": 39896,
+                "stars": 39902,
                 "topics": [
                   "agents",
                   "ai",
@@ -2086,11 +2086,11 @@
                 "id": 1198539,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:26:11Z",
+                "last_commit": "2026-11-28T21:57:27Z",
                 "open_issues": 18,
                 "owner": "lutzroeder",
                 "repo": "netron",
-                "stars": 33738,
+                "stars": 33742,
                 "topics": [
                   "ai",
                   "coreml",
@@ -2124,11 +2124,11 @@
                 "id": 136202695,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T16:37:25Z",
-                "open_issues": 2304,
+                "last_commit": "2026-11-29T12:56:30Z",
+                "open_issues": 2301,
                 "owner": "mlflow",
                 "repo": "mlflow",
-                "stars": 29001,
+                "stars": 29019,
                 "topics": [
                   "agentops",
                   "agents",
@@ -2221,10 +2221,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T01:44:00Z",
-                "open_issues": 282,
+                "open_issues": 289,
                 "owner": "bentoml",
                 "repo": "BentoML",
-                "stars": 8950,
+                "stars": 8952,
                 "topics": [
                   "ai-inference",
                   "deep-learning",
@@ -2261,7 +2261,7 @@
                 "open_issues": 126,
                 "owner": "flashlight",
                 "repo": "flashlight",
-                "stars": 5479,
+                "stars": 5478,
                 "topics": [
                   "autograd",
                   "cpp",
@@ -2290,7 +2290,7 @@
                 "open_issues": 154,
                 "owner": "microsoft",
                 "repo": "SynapseML",
-                "stars": 5260,
+                "stars": 5261,
                 "topics": [
                   "ai",
                   "apache-spark",
@@ -2370,7 +2370,7 @@
                 "open_issues": 123,
                 "owner": "polyaxon",
                 "repo": "polyaxon",
-                "stars": 3750,
+                "stars": 3753,
                 "topics": [
                   "agents",
                   "artificial-intelligence",
@@ -2502,7 +2502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:30:53.017Z",
+    "last_updated": "2026-11-29T17:48:29.317Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Earth Science's Artificial Intelligence (AI) tutorials, notebooks, software, datasets, courses, books, video lectures and papers.  Contributions most welcome.",
